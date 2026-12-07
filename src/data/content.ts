@@ -527,9 +527,14 @@ export const journey: JourneyItem[] = [
 /** Topluluk kartları (tarih gerektirmeyen gönüllülük ve sosyal sorumluluk) */
 export const community = [
   {
-    title: "ÇYDD Gönüllüsü",
-    org: "Çağdaş Yaşamı Destekleme Derneği",
-    text: "Eğitimde fırsat eşitliğini destekleyen ÇYDD'nin gönüllü çalışmalarında yer alıyorum.",
+    title: "Ar-Ge Topluluğu",
+    org: "Düzce Üniversitesi",
+    text: "TEKNOFEST yarışmalarına yönelik, mühendislik derinliği yüksek ve çok disiplinli projelerde aktif olarak yer alıyorum.",
+  },
+  {
+    title: "GDG Düzce",
+    org: "Google Developer Groups",
+    text: "Topluluğun hackathon yarışmalarına katılıyor, ufkumu genişletmek için sektörden konuşmacıların etkinliklerini takip ediyorum.",
   },
   {
     title: "Uluslararası Gönüllülük",
